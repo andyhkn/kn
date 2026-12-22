@@ -1,6 +1,5 @@
 # Areas of work
 
-The work focuses on four areas where sound technical advice and practical experience matter.
 
 ## Climate Risk & Infrastructure Resilience
 
