@@ -31,7 +31,7 @@ main {
     font-size: 1.8rem;
     font-weight: 700;
     letter-spacing: -1.5px;
-    color: #222;
+    color: #245447;
 }
 
 /* Headings */
@@ -73,11 +73,12 @@ li {
 
 /* Links */
 a {
-    color: #176b87;
+    color: #3D6558;
     text-decoration: none;
 }
 
 a:hover {
+    color: #1B4035;
     text-decoration: underline;
 }
 
@@ -94,6 +95,11 @@ nav a {
     margin: 0 12px 0 0;
     font-size: 0.95rem;
     font-weight: 500;
+    color: #245447;
+}
+
+nav a:hover {
+    color: #1B4035;
 }
 
 /* Images */
