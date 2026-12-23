@@ -12,7 +12,7 @@ She has worked on greenhouse gas inventories and emissions reduction plans, clim
 
 Marta is comfortable working through complex technical issues, but the advice needs to be useful to the people making decisions and delivering projects.
 
-# Case studies
+## Case studies
 
 **[Case study title 1]**
 
