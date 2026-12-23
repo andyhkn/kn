@@ -31,7 +31,7 @@ main {
     font-size: 1.8rem;
     font-weight: 700;
     letter-spacing: -1.5px;
-    color: #245447;
+    color: #39765D;
 }
 
 /* Headings */
@@ -95,7 +95,7 @@ nav a {
     margin: 0 12px 0 0;
     font-size: 0.95rem;
     font-weight: 500;
-    color: #245447;
+    color: #39765D;
 }
 
 nav a:hover {
