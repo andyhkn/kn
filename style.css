@@ -1,0 +1,140 @@
+
+/* Basic reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #333;
+    background: #fff;
+}
+
+/* Main page layout */
+main {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    line-height: 1.25;
+    color: #222;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+    margin-bottom: 0.8rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-top: 1.8rem;
+}
+
+/* Paragraphs and lists */
+p {
+    margin: 0 0 1.2rem;
+}
+
+ul, ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+/* Links */
+a {
+    color: #176b87;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation */
+nav {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 16px 25px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 12px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1.5rem 0;
+    border-radius: 4px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+}
+
+th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #f5f6f7;
+    font-weight: 600;
+}
+
+/* Quotes */
+blockquote {
+    margin: 1.5rem 0;
+    padding: 0.5rem 1.2rem;
+    border-left: 3px solid #176b87;
+    color: #555;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    main {
+        margin: 25px auto;
+        padding: 0 18px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+}
