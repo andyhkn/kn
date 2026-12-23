@@ -41,6 +41,14 @@ main {
     margin-bottom: 50px;
 }
 
+/* Home page tagline */
+#tagline {
+    color: #39765D;
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
 /* Headings */
 h1, h2, h3 {
     line-height: 1.25;
