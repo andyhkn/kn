@@ -8,6 +8,6 @@ K/N provides specialist advice and project support to organisations dealing with
 
 Sometimes an organisation needs specialist knowledge it doesn't have in-house. Sometimes it simply needs another experienced person to help get the work done. K/N provides both.
 
-K/N aims to do useful work, make a positive contribution, and help leave things better than we found them.
+K/N aims to do useful work, make a positive contribution, and help leave things better than they were found.
 
 **[Get in touch](contact.html)**
