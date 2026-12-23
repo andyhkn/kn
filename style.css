@@ -15,23 +15,30 @@ body {
     background: #fff;
 }
 
-/* Main page layout */
-main {
+/* Shared content alignment */
+#logo, main {
     max-width: 850px;
-    margin: 50px auto;
-    padding: 0 25px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 25px;
+    padding-right: 25px;
 }
 
 /* Logo */
 #logo {
-    max-width: 850px;
-    margin: 25px auto 10px;
-    padding: 0 25px;
-    font-family: "Arial", sans-serif;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
     font-size: 1.8rem;
     font-weight: 700;
     letter-spacing: -1.5px;
     color: #39765D;
+}
+
+/* Main page layout */
+main {
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
 
 /* Headings */
@@ -134,23 +141,33 @@ th {
 blockquote {
     margin: 1.5rem 0;
     padding: 0.5rem 1.2rem;
-    border-left: 3px solid #176b87;
+    border-left: 3px solid #39765D;
     color: #555;
 }
 
 /* Mobile layout */
 @media (max-width: 600px) {
-    main {
-        margin: 25px auto;
-        padding: 0 18px;
+
+    #logo, main {
+        padding-left: 18px;
+        padding-right: 18px;
     }
 
-    nav {
-        padding: 16px 18px;
+    #logo {
+        margin-top: 20px;
+    }
+
+    main {
+        margin-top: 25px;
+        margin-bottom: 25px;
     }
 
     h1 {
         font-size: 1.8rem;
+    }
+
+    nav {
+        padding: 16px 18px;
     }
 
     nav a {
