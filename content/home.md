@@ -1,8 +1,8 @@
-### Climate · Infrastructure Resilience · Carbon · Nature
+
+### Climate risk and adaptation · Infrastructure resilience · Carbon accounting · Nature-related assessment · Environmental performance.
 
 # Experienced advice. Practical support. Direct involvement.
 
-Climate risk and adaptation, infrastructure resilience, carbon accounting, nature-related assessment, and environmental performance.
 
 K/N provides specialist advice and project support to organisations dealing with climate and environmental challenges. Led by Marta Karlik-Neale, the practice brings more than 25 years of experience across environmental consulting, local government, and infrastructure.
 
