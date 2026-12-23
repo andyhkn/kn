@@ -8,7 +8,5 @@ Marta is happy to discuss the requirement and work out whether she can help.
 
 **Marta Karlik-Neale**\
 Principal Consultant\
-K/N\
-[Email address]\
-[Phone number]\
-[LinkedIn]
+marta.k.neale@gmail.com
+

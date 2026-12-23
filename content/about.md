@@ -1,4 +1,4 @@
-# Who
+# About
 
 ## Marta Karlik-Neale
 
