@@ -71,13 +71,15 @@ a:hover {
 
 /* Navigation */
 nav {
+    max-width: 850px;
+    margin: 0 auto;
     border-bottom: 1px solid #e5e5e5;
     padding: 16px 25px;
-    text-align: center;
+    text-align: left;
 }
 
 nav a {
-    margin: 0 12px;
+    margin: 0 12px 0 0;
     font-size: 0.95rem;
     font-weight: 500;
 }
@@ -125,13 +127,17 @@ blockquote {
         padding: 0 18px;
     }
 
+    nav {
+        padding: 16px 18px;
+    }
+
     h1 {
         font-size: 1.8rem;
     }
 
     nav a {
         display: inline-block;
-        margin: 5px 8px;
+        margin: 5px 12px 5px 0;
     }
 
     table {

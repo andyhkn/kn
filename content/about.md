@@ -14,7 +14,7 @@ Marta is comfortable working through complex technical issues, but the advice ne
 
 # Case studies
 
-*[Case study title 1]*
+**[Case study title 1]**
 
 [Case study detail 1]
 
